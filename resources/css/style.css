@@ -1,0 +1,85 @@
+body {
+ 
+  text-align: center;
+  padding: 20px;
+}
+
+.logo img {
+  width: 200px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-size: 1.25rem;
+  margin-bottom: 10px;
+}
+
+.flex {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.flexColumn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.headerInfo {
+  margin-bottom: 25px;
+}
+
+.player {
+  min-width: 240px;
+}
+
+.suit {
+  min-height: 310px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.suit img {
+  width: 220px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+#draw {
+  cursor: pointer;
+  padding: 14px 32px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  user-select: none;
+  background-color: LightGray;
+  }
+
+
+
+@media only screen and (max-width: 850px) {
+  .flex {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .suit {
+    min-height: 220px;
+  }
+
+  .suit img {
+    width: 150px;
+  }
+}
+

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>War</title>
+  <link href="resources/css/reset.css" rel="stylesheet" type="text/css"/>
+  <link href="resources/css/style.css" rel="stylesheet" type="text/css">
+  <link rel="icon" type="image/png" href="resources/images/favicon.png">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+  <header>
+    <div class="logo">
+      <img src="resources/images/images.jpeg" width="225" height="150" alt="Logo" />
+    </div>
+  </header>
+
+  <div id="practice" style="font-size: 2rem"></div>
+
+  <div id="gameBoard" class="flexColumn">
+    <div class="headerInfo">
+      <h1>War!</h1>
+      <h2 id="winner">Winner</h2>
+    </div>
+
+    <div class="arena flex">
+      <!-- Left Side: Player 1 -->
+      <div id="firstPlayer" class="flexColumn player">
+        <h1>First Player</h1>
+        <h2>Cards: <span id="player1Count"></span></h2>
+        <div id="firstPlayerNumber" class="number"></div>
+        <div id="firstPlayerSuit" class="suit"></div>
+      </div>
+
+      <!-- Center: Draw Button -->
+      <h1 id="draw">Draw</h1>
+
+      <!-- Right Side: Player 2 -->
+      <div id="secondPlayer" class="flexColumn player">
+        <h1>Second Player</h1>
+        <h2>Cards: <span id="player2Count"></span></h2>
+        <div id="secondPlayerNumber" class="number"></div>
+        <div id="secondPlayerSuit" class="suit"></div>
+      </div>
+    </div>
+  </div>
+
+<script src= "https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script type="text/javascript" src="resources/js/script.js"></script>
+</body>
+</html>
